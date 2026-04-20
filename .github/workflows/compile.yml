@@ -1,4 +1,4 @@
-name: Compile and push dist file
+name: Compile and push dist file test to see if master fails
 
 on: [push, pull_request]
 
